@@ -34,7 +34,7 @@
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "xuanseal-bazi-mcp": "./dist/mcp/cli.js"
+    "xuanseal-bazi-mcp": "dist/mcp/cli.js"
   },
   "exports": {
     ".": {
