@@ -10,7 +10,7 @@
 
 通用大模型直接推算干支四柱、农历闰月和精确节气切换时极易出现幻觉——例如混淆 2026 丙午火马年与 2027 丁未火羊年的**立春精确切换时刻（2027-02-04 09:46:18 UTC+8）**与农历春节（2027-02-06）。
 
-`@xuanseal/bazi-mcp` 在你本机执行纯数学历法计算：
+`xuanseal-bazi-mcp` 在你本机执行纯数学历法计算：
 
 - **精确节气切换**：年柱按 UTC+8 精确立春时刻切换，月柱按十二节精确时刻切换。
 - **诚实边界标注**：若未提供出生时辰或时区且日期落在节气边界日，明确标注边界不确定性，绝不静默猜测。
@@ -26,7 +26,7 @@
   "mcpServers": {
     "xuanseal-bazi": {
       "command": "npx",
-      "args": ["-y", "@xuanseal/bazi-mcp"]
+      "args": ["-y", "xuanseal-bazi-mcp"]
     }
   }
 }
@@ -35,7 +35,7 @@
 ### Claude Code
 
 ```bash
-claude mcp add xuanseal-bazi -- npx -y @xuanseal/bazi-mcp
+claude mcp add xuanseal-bazi -- npx -y xuanseal-bazi-mcp
 ```
 
 ## 工具列表

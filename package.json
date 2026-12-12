@@ -1,7 +1,7 @@
 {
-  "name": "@xuanseal/bazi-mcp",
+  "name": "xuanseal-bazi-mcp",
   "version": "1.0.0",
-  "mcpName": "com.xuanseal/bazi-mcp",
+  "mcpName": "io.github.xuanseal/xuanseal-bazi-mcp",
   "description": "Local-only deterministic Chinese solar-term calendar, lunar conversion, and Four Pillars (BaZi) structural MCP server by XuanSeal.",
   "license": "MIT",
   "type": "module",

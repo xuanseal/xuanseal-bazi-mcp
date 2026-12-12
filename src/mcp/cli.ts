@@ -11,7 +11,7 @@ function printUsage(): void {
       'Local-only deterministic Chinese solar-term calendar and Four Pillars (BaZi) MCP server.',
       '',
       'Usage:',
-      '  npx -y @xuanseal/bazi-mcp       Start MCP server on stdio',
+      '  npx -y xuanseal-bazi-mcp        Start MCP server on stdio',
       '  xuanseal-bazi-mcp --version     Print version and exit',
       '  xuanseal-bazi-mcp --help        Print this help message',
       '',

@@ -10,7 +10,7 @@ Language: **English** | [简体中文](./README.zh.md)
 
 General-purpose language models frequently miscalculate sexagenary (GanZhi) pillars, leap lunar months, and exact solar-term cutoffs — for example, confusing the 2026 Fire Horse (`丙午`) and 2027 Fire Goat (`丁未`) transition at **Lichun (2027-02-04 09:46:18 UTC+8)** versus Lunar New Year (2027-02-06).
 
-`@xuanseal/bazi-mcp` computes calendar facts deterministically on your own machine:
+`xuanseal-bazi-mcp` computes calendar facts deterministically on your own machine:
 
 - **Exact solar-term cutoffs**: Year pillars switch at the exact UTC+8 Lichun instant; month pillars switch at the 12 month-opening solar terms (*Jie*).
 - **Honest boundary detection**: When birth time or timezone offset is omitted on a solar-term transition day, the tool explicitly flags boundary ambiguity instead of guessing.
@@ -28,7 +28,7 @@ Add to your MCP client configuration:
   "mcpServers": {
     "xuanseal-bazi": {
       "command": "npx",
-      "args": ["-y", "@xuanseal/bazi-mcp"]
+      "args": ["-y", "xuanseal-bazi-mcp"]
     }
   }
 }
@@ -37,7 +37,7 @@ Add to your MCP client configuration:
 ### Claude Code
 
 ```bash
-claude mcp add xuanseal-bazi -- npx -y @xuanseal/bazi-mcp
+claude mcp add xuanseal-bazi -- npx -y xuanseal-bazi-mcp
 ```
 
 ## Available Tools
