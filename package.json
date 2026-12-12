@@ -1,0 +1,72 @@
+{
+  "name": "@xuanseal/bazi-mcp",
+  "version": "1.0.0",
+  "mcpName": "com.xuanseal/bazi-mcp",
+  "description": "Local-only deterministic Chinese solar-term calendar, lunar conversion, and Four Pillars (BaZi) structural MCP server by XuanSeal.",
+  "license": "MIT",
+  "type": "module",
+  "author": {
+    "name": "XuanSeal (LumenNest Labs LLC)",
+    "email": "support@xuanseal.com",
+    "url": "https://xuanseal.com"
+  },
+  "homepage": "https://xuanseal.com/methodology",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xuanseal/xuanseal-bazi-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xuanseal/xuanseal-bazi-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bazi",
+    "four-pillars",
+    "chinese-calendar",
+    "solar-terms",
+    "lunar-calendar",
+    "xuanseal"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "xuanseal-bazi-mcp": "./dist/mcp/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/mcp/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "start": "node dist/mcp/cli.js",
+    "prepublishOnly": "pnpm run build && pnpm run test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.5.0",
+    "lunar-javascript": "1.7.7",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}

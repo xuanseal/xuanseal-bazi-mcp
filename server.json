@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.xuanseal/bazi-mcp",
+  "title": "XuanSeal BaZi & Chinese Solar Calendar MCP",
+  "description": "Local-only deterministic Chinese solar-term calendar, lunar conversion, and Four Pillars (BaZi) structural calculator with Lichun boundary checks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://xuanseal.com/methodology",
+  "repository": {
+    "url": "https://github.com/xuanseal/xuanseal-bazi-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@xuanseal/bazi-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

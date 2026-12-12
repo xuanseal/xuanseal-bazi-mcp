@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "source": "Verified against lunar-javascript@1.7.7 and XuanSeal BaZi exact solar-term rules",
+  "baziCases": [
+    {
+      "id": "lichun-2027-before-1m",
+      "description": "1 minute before 2027 Lichun (2027-02-04 09:46:18 UTC+8) stays Bing-Wu Fire Horse",
+      "input": { "birthDate": "2027-02-04", "birthTime": "09:45", "utcOffsetMinutes": 480 },
+      "expected": {
+        "year": "丙午",
+        "month": "辛丑",
+        "day": "甲寅",
+        "time": "己巳",
+        "dayMaster": "甲",
+        "zodiacByLichun": "horse",
+        "yearPillarAmbiguous": false,
+        "monthPillarAmbiguous": false
+      }
+    },
+    {
+      "id": "lichun-2027-after-1m",
+      "description": "1 minute after 2027 Lichun switches to Ding-Wei Fire Goat",
+      "input": { "birthDate": "2027-02-04", "birthTime": "09:47", "utcOffsetMinutes": 480 },
+      "expected": {
+        "year": "丁未",
+        "month": "壬寅",
+        "day": "甲寅",
+        "time": "己巳",
+        "dayMaster": "甲",
+        "zodiacByLichun": "goat",
+        "yearPillarAmbiguous": false,
+        "monthPillarAmbiguous": false
+      }
+    },
+    {
+      "id": "lichun-2027-exact-minute-ambiguous",
+      "description": "HH:mm without seconds on 09:46 spans 09:46:18 and must flag ambiguity",
+      "input": { "birthDate": "2027-02-04", "birthTime": "09:46", "utcOffsetMinutes": 480 },
+      "expected": {
+        "year": "丙午",
+        "month": "辛丑",
+        "day": "甲寅",
+        "time": "己巳",
+        "dayMaster": "甲",
+        "zodiacByLichun": "horse",
+        "yearPillarAmbiguous": true,
+        "monthPillarAmbiguous": true
+      }
+    },
+    {
+      "id": "lichun-2027-new-york-utc-minus-5-after",
+      "description": "New York 2027-02-03 20:47 UTC-5 equals 2027-02-04 09:47 UTC+8 (year/month Ding-Wei/Ren-Yin, local day Gui-Chou)",
+      "input": { "birthDate": "2027-02-03", "birthTime": "20:47", "utcOffsetMinutes": -300 },
+      "expected": {
+        "year": "丁未",
+        "month": "壬寅",
+        "day": "癸丑",
+        "time": "壬戌",
+        "dayMaster": "癸",
+        "zodiacByLichun": "goat",
+        "yearPillarAmbiguous": false,
+        "monthPillarAmbiguous": false
+      }
+    },
+    {
+      "id": "cny-2027-midday",
+      "description": "2027 Lunar New Year (2027-02-06 12:00 UTC+8)",
+      "input": { "birthDate": "2027-02-06", "birthTime": "12:00", "utcOffsetMinutes": 480 },
+      "expected": {
+        "year": "丁未",
+        "month": "壬寅",
+        "day": "丙辰",
+        "time": "甲午",
+        "dayMaster": "丙",
+        "zodiacByLichun": "goat",
+        "yearPillarAmbiguous": false,
+        "monthPillarAmbiguous": false
+      }
+    },
+    {
+      "id": "standard-1990-midday",
+      "description": "Standard midday chart with deterministic Five Elements surface counts",
+      "input": { "birthDate": "1990-05-15", "birthTime": "14:30", "utcOffsetMinutes": 480 },
+      "expected": {
+        "year": "庚午",
+        "month": "辛巳",
+        "day": "庚辰",
+        "time": "癸未",
+        "dayMaster": "庚",
+        "zodiacByLichun": "horse",
+        "yearPillarAmbiguous": false,
+        "monthPillarAmbiguous": false,
+        "elements": { "wood": 0, "fire": 2, "earth": 2, "metal": 3, "water": 1 }
+      }
+    },
+    {
+      "id": "late-zi-1990-keeps-civil-day",
+      "description": "Late Zi hour (23:30) keeps the same civil day pillar (sect=2 convention)",
+      "input": { "birthDate": "1990-05-15", "birthTime": "23:30", "utcOffsetMinutes": 480 },
+      "expected": {
+        "year": "庚午",
+        "month": "辛巳",
+        "day": "庚辰",
+        "time": "戊子",
+        "dayMaster": "庚",
+        "zodiacByLichun": "horse",
+        "yearPillarAmbiguous": false,
+        "monthPillarAmbiguous": false
+      }
+    },
+    {
+      "id": "unknown-hour-2027-lichun-day",
+      "description": "Unknown birth time on 2027-02-04 omits hour pillar and flags Lichun boundary ambiguity",
+      "input": { "birthDate": "2027-02-04" },
+      "expected": {
+        "year": "丁未",
+        "month": "壬寅",
+        "day": "甲寅",
+        "time": null,
+        "dayMaster": "甲",
+        "zodiacByLichun": "goat",
+        "yearPillarAmbiguous": true,
+        "monthPillarAmbiguous": true
+      }
+    }
+  ],
+  "conversionCases": [
+    {
+      "solarDate": "2025-07-25",
+      "lunar": { "year": 2025, "month": 6, "day": 1, "isLeapMonth": true }
+    },
+    {
+      "solarDate": "2027-02-06",
+      "lunar": { "year": 2027, "month": 1, "day": 1, "isLeapMonth": false }
+    },
+    {
+      "solarDate": "2026-12-12",
+      "lunar": { "year": 2026, "month": 11, "day": 4, "isLeapMonth": false }
+    }
+  ]
+}
