@@ -38,6 +38,8 @@ describe('Compliance, privacy, zero-network, and public-API boundary guards', ()
     expect(srv.repository.url).toBe(
       'https://github.com/xuanseal/xuanseal-bazi-mcp',
     );
+    expect(srv.title.length).toBeLessThanOrEqual(100);
+    expect(srv.description.length).toBeLessThanOrEqual(100);
   });
 
   it('public npm API exports only approved high-level functions and never exposes raw underlying calendar classes (P1-02)', () => {
