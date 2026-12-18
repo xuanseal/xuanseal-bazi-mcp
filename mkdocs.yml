@@ -1,0 +1,14 @@
+site_name: XuanSeal BaZi & Solar Calendar MCP
+site_description: Local-only deterministic Chinese solar-term calendar, Gregorian/Lunar conversion, and Four Pillars (BaZi) MCP server documentation.
+site_url: https://xuanseal-bazi-mcp.readthedocs.io/
+repo_url: https://github.com/xuanseal/xuanseal-bazi-mcp
+repo_name: xuanseal/xuanseal-bazi-mcp
+theme:
+  name: material
+  palette:
+    primary: brown
+    accent: deep orange
+nav:
+  - Overview: index.md
+  - Astronomical Methodology: methodology.md
+  - 2027 Fire Goat & Li Chun Reference: solar-terms-2027.md
