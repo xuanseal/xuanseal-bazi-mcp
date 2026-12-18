@@ -52,10 +52,14 @@ claude mcp add xuanseal-bazi -- npx -y xuanseal-bazi-mcp
 | --- | --- |
 | `xuanseal://methodology` | XuanSeal 节气切换、晚子时口径与边界不确定性方法说明，附官网 [xuanseal.com/methodology](https://xuanseal.com/methodology)。 |
 
+## Agent Skill（`SKILL.md`）
+
+仓库附带一份符合 [Agent Skills（`agentskills.io`）](https://agentskills.io) 规范的纯声明式技能文件：[`skills/xuanseal-bazi/SKILL.md`](https://github.com/xuanseal/xuanseal-bazi-mcp/blob/main/skills/xuanseal-bazi/SKILL.md)。安装该技能仅提供工具调用指引，不会自动安装或注册 MCP 服务器，需先在你的 AI 客户端中配置好 `xuanseal-bazi-mcp`。
+
 ## 隐私与范围说明
 
 - **零上传至 XuanSeal**：全部计算在你的本地 Node.js 进程内完成，不向 XuanSeal 服务器发送任何出生日期或查询记录。
-- **第三方环境说明**：首次使用 `npx` 启动需要联网从 npm 下载程序包；本工具返回给你的 AI 客户端的结构化历法数据，由你自行选用的 AI 客户端按其隐私政策处理。
+- **第三方环境说明**：首次使用 `npx` 启动需要联网从 npm 下载程序包；本工具返回给你的 AI 客户端的结构化结果（含 `calculate_bazi_pillars` 回显的输入参数）由你自行选用的 AI 客户端按其隐私政策处理。
 - **用途声明**：本工具仅提供传统文化、历法与四柱结构化参考数据。如需在线完整排盘与更多工具，请访问 [XuanSeal](https://xuanseal.com/chinese-astrology/calculator)。隐私政策见 [xuanseal.com/privacy](https://xuanseal.com/privacy)。
 
 ## 本地开发与测试

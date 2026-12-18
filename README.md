@@ -54,10 +54,14 @@ claude mcp add xuanseal-bazi -- npx -y xuanseal-bazi-mcp
 | --- | --- |
 | `xuanseal://methodology` | Concise reference on XuanSeal's solar-term cutoffs, late Zi hour convention, boundary uncertainty rules, and link to [xuanseal.com/methodology](https://xuanseal.com/methodology). |
 
+## Agent Skill (`SKILL.md`)
+
+A pure declarative [Agent Skills (`agentskills.io`)](https://agentskills.io) definition is available at [`skills/xuanseal-bazi/SKILL.md`](https://github.com/xuanseal/xuanseal-bazi-mcp/blob/main/skills/xuanseal-bazi/SKILL.md) for compatible AI coding and desktop agents. Installing the skill provides tool-usage guidance only and requires `xuanseal-bazi-mcp` to be configured in your MCP client separately.
+
 ## Privacy & Scope
 
 - **Zero XuanSeal network calls**: All calendar and pillar arithmetic executes locally inside your Node.js process. No birth dates or queries are transmitted to XuanSeal servers.
-- **Third-party runtime note**: Installing the package via `npx` downloads the npm package from the npm registry once. Structured results returned by this local server are processed by whichever AI client you connect it to under that client's privacy policy.
+- **Third-party runtime note**: Installing the package via `npx` downloads the npm package from the npm registry once. Tool responses (including echoed input fields in `calculate_bazi_pillars`) are returned to and processed by whichever AI client you connect to, under that client's privacy policy.
 - **Scope & disclaimer**: This package provides deterministic cultural, historical, and structural calendar data only. For full chart tools and optional long-form readings, visit [XuanSeal](https://xuanseal.com/chinese-astrology/calculator). See our [Privacy Policy](https://xuanseal.com/privacy) and [Methodology](https://xuanseal.com/methodology).
 
 ## Development
